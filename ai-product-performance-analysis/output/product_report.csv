@@ -1,0 +1,9 @@
+product_id,product,category,revenue,units,returns,return_rate_pct,avg_rating,sentiment,forecast_growth_pct,score,tier
+1,SmartWatch X,Wearables,2483122,12478,431,3.45,4.05,0.79,6.61,99.2,Top performer
+2,NoiseCancel Pro,Audio,2024910,13590,583,4.29,3.92,0.78,4.29,87.6,Top performer
+5,Gaming Mouse G7,Accessories,604868,10252,498,4.86,3.6,0.7,6.86,58.4,Average
+4,PowerBank 20K,Accessories,646503,16577,854,5.15,3.64,0.7,2.06,55.8,Average
+8,BT Speaker Mini,Audio,387450,11070,810,7.32,3.72,0.7,7.85,54.7,Average
+3,EcoBottle,Home,482150,19286,1294,6.71,3.61,0.71,-1.95,49.3,Average
+7,Fitness Band Lite,Wearables,580601,11849,1226,10.35,3.02,0.55,0.94,26.0,Needs attention
+6,Smart Lamp,Home,207045,4601,431,9.37,3.0,0.55,-32.43,1.5,Needs attention

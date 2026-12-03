@@ -1,0 +1,185 @@
+product_id,product,category,month,units,revenue,returns
+1,SmartWatch X,Wearables,2025-01,400,79600,16
+1,SmartWatch X,Wearables,2025-02,423,84177,12
+1,SmartWatch X,Wearables,2025-03,444,88356,12
+1,SmartWatch X,Wearables,2025-04,475,94525,24
+1,SmartWatch X,Wearables,2025-05,471,93729,14
+1,SmartWatch X,Wearables,2025-06,497,98903,20
+1,SmartWatch X,Wearables,2025-07,486,96714,13
+1,SmartWatch X,Wearables,2025-08,481,95719,21
+1,SmartWatch X,Wearables,2025-09,452,89948,15
+1,SmartWatch X,Wearables,2025-10,448,89152,11
+1,SmartWatch X,Wearables,2025-11,468,93132,16
+1,SmartWatch X,Wearables,2025-12,507,100893,20
+1,SmartWatch X,Wearables,2026-01,571,113629,20
+1,SmartWatch X,Wearables,2026-02,537,106863,17
+1,SmartWatch X,Wearables,2026-03,622,123778,24
+1,SmartWatch X,Wearables,2026-04,605,120395,20
+1,SmartWatch X,Wearables,2026-05,628,124972,18
+1,SmartWatch X,Wearables,2026-06,679,135121,20
+1,SmartWatch X,Wearables,2026-07,651,129549,30
+1,SmartWatch X,Wearables,2026-08,635,126365,23
+1,SmartWatch X,Wearables,2026-09,654,130146,25
+1,SmartWatch X,Wearables,2026-10,632,125768,24
+1,SmartWatch X,Wearables,2026-11,712,141688,16
+2,NoiseCancel Pro,Audio,2025-01,546,81354,24
+2,NoiseCancel Pro,Audio,2025-02,526,78374,33
+2,NoiseCancel Pro,Audio,2025-03,591,88059,18
+2,NoiseCancel Pro,Audio,2025-04,581,86569,28
+2,NoiseCancel Pro,Audio,2025-05,574,85526,29
+2,NoiseCancel Pro,Audio,2025-06,568,84632,28
+2,NoiseCancel Pro,Audio,2025-07,600,89400,22
+2,NoiseCancel Pro,Audio,2025-08,547,81503,21
+2,NoiseCancel Pro,Audio,2025-09,535,79715,17
+2,NoiseCancel Pro,Audio,2025-10,514,76586,21
+2,NoiseCancel Pro,Audio,2025-11,572,85228,31
+2,NoiseCancel Pro,Audio,2025-12,523,77927,18
+2,NoiseCancel Pro,Audio,2026-01,612,91188,14
+2,NoiseCancel Pro,Audio,2026-02,604,89996,25
+2,NoiseCancel Pro,Audio,2026-03,679,101171,34
+2,NoiseCancel Pro,Audio,2026-04,641,95509,25
+2,NoiseCancel Pro,Audio,2026-05,644,95956,38
+2,NoiseCancel Pro,Audio,2026-06,629,93721,25
+2,NoiseCancel Pro,Audio,2026-07,639,95211,27
+2,NoiseCancel Pro,Audio,2026-08,607,90443,19
+2,NoiseCancel Pro,Audio,2026-09,603,89847,23
+2,NoiseCancel Pro,Audio,2026-10,640,95360,32
+2,NoiseCancel Pro,Audio,2026-11,615,91635,31
+3,EcoBottle,Home,2025-01,881,22025,69
+3,EcoBottle,Home,2025-02,931,23275,68
+3,EcoBottle,Home,2025-03,884,22100,63
+3,EcoBottle,Home,2025-04,868,21700,41
+3,EcoBottle,Home,2025-05,929,23225,54
+3,EcoBottle,Home,2025-06,924,23100,83
+3,EcoBottle,Home,2025-07,831,20775,51
+3,EcoBottle,Home,2025-08,847,21175,61
+3,EcoBottle,Home,2025-09,796,19900,52
+3,EcoBottle,Home,2025-10,829,20725,60
+3,EcoBottle,Home,2025-11,741,18525,49
+3,EcoBottle,Home,2025-12,821,20525,47
+3,EcoBottle,Home,2026-01,866,21650,51
+3,EcoBottle,Home,2026-02,936,23400,65
+3,EcoBottle,Home,2026-03,911,22775,56
+3,EcoBottle,Home,2026-04,905,22625,43
+3,EcoBottle,Home,2026-05,837,20925,59
+3,EcoBottle,Home,2026-06,753,18825,57
+3,EcoBottle,Home,2026-07,733,18325,55
+3,EcoBottle,Home,2026-08,742,18550,56
+3,EcoBottle,Home,2026-09,764,19100,40
+3,EcoBottle,Home,2026-10,811,20275,66
+3,EcoBottle,Home,2026-11,746,18650,48
+4,PowerBank 20K,Accessories,2025-01,693,27027,32
+4,PowerBank 20K,Accessories,2025-02,776,30264,39
+4,PowerBank 20K,Accessories,2025-03,750,29250,36
+4,PowerBank 20K,Accessories,2025-04,735,28665,31
+4,PowerBank 20K,Accessories,2025-05,809,31551,44
+4,PowerBank 20K,Accessories,2025-06,778,30342,43
+4,PowerBank 20K,Accessories,2025-07,682,26598,35
+4,PowerBank 20K,Accessories,2025-08,662,25818,37
+4,PowerBank 20K,Accessories,2025-09,651,25389,34
+4,PowerBank 20K,Accessories,2025-10,604,23556,28
+4,PowerBank 20K,Accessories,2025-11,740,28860,36
+4,PowerBank 20K,Accessories,2025-12,649,25311,38
+4,PowerBank 20K,Accessories,2026-01,783,30537,32
+4,PowerBank 20K,Accessories,2026-02,745,29055,37
+4,PowerBank 20K,Accessories,2026-03,702,27378,44
+4,PowerBank 20K,Accessories,2026-04,785,30615,44
+4,PowerBank 20K,Accessories,2026-05,748,29172,45
+4,PowerBank 20K,Accessories,2026-06,739,28821,40
+4,PowerBank 20K,Accessories,2026-07,689,26871,30
+4,PowerBank 20K,Accessories,2026-08,766,29874,39
+4,PowerBank 20K,Accessories,2026-09,703,27417,39
+4,PowerBank 20K,Accessories,2026-10,667,26013,33
+4,PowerBank 20K,Accessories,2026-11,721,28119,38
+5,Gaming Mouse G7,Accessories,2025-01,346,20414,17
+5,Gaming Mouse G7,Accessories,2025-02,397,23423,22
+5,Gaming Mouse G7,Accessories,2025-03,400,23600,17
+5,Gaming Mouse G7,Accessories,2025-04,375,22125,22
+5,Gaming Mouse G7,Accessories,2025-05,430,25370,20
+5,Gaming Mouse G7,Accessories,2025-06,420,24780,24
+5,Gaming Mouse G7,Accessories,2025-07,421,24839,24
+5,Gaming Mouse G7,Accessories,2025-08,389,22951,25
+5,Gaming Mouse G7,Accessories,2025-09,371,21889,21
+5,Gaming Mouse G7,Accessories,2025-10,413,24367,24
+5,Gaming Mouse G7,Accessories,2025-11,455,26845,29
+5,Gaming Mouse G7,Accessories,2025-12,410,24190,13
+5,Gaming Mouse G7,Accessories,2026-01,475,28025,18
+5,Gaming Mouse G7,Accessories,2026-02,480,28320,28
+5,Gaming Mouse G7,Accessories,2026-03,465,27435,13
+5,Gaming Mouse G7,Accessories,2026-04,518,30562,26
+5,Gaming Mouse G7,Accessories,2026-05,513,30267,25
+5,Gaming Mouse G7,Accessories,2026-06,498,29382,17
+5,Gaming Mouse G7,Accessories,2026-07,508,29972,20
+5,Gaming Mouse G7,Accessories,2026-08,472,27848,25
+5,Gaming Mouse G7,Accessories,2026-09,504,29736,27
+5,Gaming Mouse G7,Accessories,2026-10,490,28910,21
+5,Gaming Mouse G7,Accessories,2026-11,502,29618,20
+6,Smart Lamp,Home,2025-01,303,13635,27
+6,Smart Lamp,Home,2025-02,309,13905,31
+6,Smart Lamp,Home,2025-03,339,15255,28
+6,Smart Lamp,Home,2025-04,312,14040,30
+6,Smart Lamp,Home,2025-05,284,12780,23
+6,Smart Lamp,Home,2025-06,258,11610,27
+6,Smart Lamp,Home,2025-07,244,10980,24
+6,Smart Lamp,Home,2025-08,219,9855,23
+6,Smart Lamp,Home,2025-09,206,9270,15
+6,Smart Lamp,Home,2025-10,182,8190,14
+6,Smart Lamp,Home,2025-11,130,5850,12
+6,Smart Lamp,Home,2025-12,213,9585,20
+6,Smart Lamp,Home,2026-01,170,7650,15
+6,Smart Lamp,Home,2026-02,215,9675,21
+6,Smart Lamp,Home,2026-03,195,8775,19
+6,Smart Lamp,Home,2026-04,189,8505,20
+6,Smart Lamp,Home,2026-05,186,8370,18
+6,Smart Lamp,Home,2026-06,140,6300,14
+6,Smart Lamp,Home,2026-07,125,5625,13
+6,Smart Lamp,Home,2026-08,94,4230,9
+6,Smart Lamp,Home,2026-09,99,4455,8
+6,Smart Lamp,Home,2026-10,117,5265,13
+6,Smart Lamp,Home,2026-11,72,3240,7
+7,Fitness Band Lite,Wearables,2025-01,664,32536,51
+7,Fitness Band Lite,Wearables,2025-02,673,32977,69
+7,Fitness Band Lite,Wearables,2025-03,674,33026,62
+7,Fitness Band Lite,Wearables,2025-04,655,32095,66
+7,Fitness Band Lite,Wearables,2025-05,693,33957,74
+7,Fitness Band Lite,Wearables,2025-06,615,30135,73
+7,Fitness Band Lite,Wearables,2025-07,556,27244,55
+7,Fitness Band Lite,Wearables,2025-08,469,22981,56
+7,Fitness Band Lite,Wearables,2025-09,546,26754,61
+7,Fitness Band Lite,Wearables,2025-10,516,25284,54
+7,Fitness Band Lite,Wearables,2025-11,493,24157,50
+7,Fitness Band Lite,Wearables,2025-12,484,23716,50
+7,Fitness Band Lite,Wearables,2026-01,564,27636,61
+7,Fitness Band Lite,Wearables,2026-02,517,25333,50
+7,Fitness Band Lite,Wearables,2026-03,502,24598,60
+7,Fitness Band Lite,Wearables,2026-04,541,26509,56
+7,Fitness Band Lite,Wearables,2026-05,489,23961,45
+7,Fitness Band Lite,Wearables,2026-06,469,22981,52
+7,Fitness Band Lite,Wearables,2026-07,418,20482,42
+7,Fitness Band Lite,Wearables,2026-08,387,18963,40
+7,Fitness Band Lite,Wearables,2026-09,302,14798,30
+7,Fitness Band Lite,Wearables,2026-10,312,15288,35
+7,Fitness Band Lite,Wearables,2026-11,310,15190,34
+8,BT Speaker Mini,Audio,2025-01,523,18305,37
+8,BT Speaker Mini,Audio,2025-02,481,16835,36
+8,BT Speaker Mini,Audio,2025-03,513,17955,32
+8,BT Speaker Mini,Audio,2025-04,531,18585,49
+8,BT Speaker Mini,Audio,2025-05,505,17675,36
+8,BT Speaker Mini,Audio,2025-06,469,16415,36
+8,BT Speaker Mini,Audio,2025-07,444,15540,27
+8,BT Speaker Mini,Audio,2025-08,497,17395,32
+8,BT Speaker Mini,Audio,2025-09,477,16695,42
+8,BT Speaker Mini,Audio,2025-10,449,15715,35
+8,BT Speaker Mini,Audio,2025-11,502,17570,36
+8,BT Speaker Mini,Audio,2025-12,443,15505,26
+8,BT Speaker Mini,Audio,2026-01,481,16835,42
+8,BT Speaker Mini,Audio,2026-02,526,18410,33
+8,BT Speaker Mini,Audio,2026-03,488,17080,33
+8,BT Speaker Mini,Audio,2026-04,526,18410,37
+8,BT Speaker Mini,Audio,2026-05,519,18165,39
+8,BT Speaker Mini,Audio,2026-06,490,17150,36
+8,BT Speaker Mini,Audio,2026-07,485,16975,35
+8,BT Speaker Mini,Audio,2026-08,475,16625,44
+8,BT Speaker Mini,Audio,2026-09,463,16205,34
+8,BT Speaker Mini,Audio,2026-10,393,13755,30
+8,BT Speaker Mini,Audio,2026-11,390,13650,23
